@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.swiper {
+  overflow: visible;
+}
+
+.swiper-slide {
+  height: auto;
+}
+
+.swiper-pagination-bullet {
+  @apply bg-brand-primary/20 opacity-100 transition;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-brand-primary;
+}
